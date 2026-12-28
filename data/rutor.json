@@ -674,14 +674,6 @@
       "fileSize": "6.25 GB"
     },
     {
-      "title": "Ballance (2004) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:175d8a8745b2b6d563fcc8b1c43d949bffabee5d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2008-12-20T00:00:00.000Z",
-      "fileSize": "130.88 MB"
-    },
-    {
       "title": "Switchball (2007) PC",
       "uris": [
         "magnet:?xt=urn:btih:63ebeb6948e5d95b7f6d6e16ae26383364091219&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -3642,6 +3634,14 @@
       "fileSize": "334.18 MB"
     },
     {
+      "title": "Крушение: Скоростные бои / Crashday: SpeedCombat (2007) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:922c215cd12816381bbb630c5d76aa7ed088410a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2009-12-26T00:00:00.000Z",
+      "fileSize": "885.30 MB"
+    },
+    {
       "title": "Спецотряд Кобра 11: Погоня Без Правил / Alarm for Cobra 11: Crash Time 3 - Highway Nights / Alarm für Cobra 11: Crash Time 3 - Highway Nights (2009) PC",
       "uris": [
         "magnet:?xt=urn:btih:f8e65d9709a116985966595214088051e7c80771&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -4736,14 +4736,6 @@
       ],
       "uploadDate": "2010-02-17T00:00:00.000Z",
       "fileSize": "15.97 GB"
-    },
-    {
-      "title": "Sins of a Solar Empire - Trinity (2010) PC | RePack",
-      "uris": [
-        "magnet:?xt=urn:btih:ecaca79ec5adf16ddf023b3b642e14828eb54e9b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2010-02-17T00:00:00.000Z",
-      "fileSize": "924.73 MB"
     },
     {
       "title": "Свободые игры для Windows - OpenGame Pack 9.10.1 [диск 2/2] (2010) PC",
@@ -8906,6 +8898,14 @@
       "fileSize": "508.74 MB"
     },
     {
+      "title": "Невероятная механика (2004) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:3d646bcfd6eba37183b7a95ffcc2e188a9289df9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2010-06-15T00:00:00.000Z",
+      "fileSize": "86.12 MB"
+    },
+    {
       "title": "Pacman (2010) PC",
       "uris": [
         "magnet:?xt=urn:btih:1491c2c52c2aafd47ea6dc37d0c8456b1de202ff&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -9664,30 +9664,6 @@
       ],
       "uploadDate": "2010-07-02T00:00:00.000Z",
       "fileSize": "10.49 MB"
-    },
-    {
-      "title": "Sacked / Оторва (2003) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:2e0c3cb03b21b0b88e910f5e71aa3f64fcdd458a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2010-07-03T00:00:00.000Z",
-      "fileSize": "79.15 MB"
-    },
-    {
-      "title": "Невероятная механика (2003) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:4306f1bb7d497cb9523029e447b96191a47a0be8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2010-07-03T00:00:00.000Z",
-      "fileSize": "83.44 MB"
-    },
-    {
-      "title": "Watchmen: The End is Nigh - Complete (2009) PC | RePack",
-      "uris": [
-        "magnet:?xt=urn:btih:a64f83bed58c91c657690ef5b222a948fc7013c7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2010-07-03T00:00:00.000Z",
-      "fileSize": "1.74 GB"
     },
     {
       "title": "LEGO Гарри Поттер: годы 1-4 (2010) PC",
@@ -11208,6 +11184,14 @@
       ],
       "uploadDate": "2010-08-18T00:00:00.000Z",
       "fileSize": "3.10 GB"
+    },
+    {
+      "title": "Виктория 2 / Victoria 2.v 1.1 + DLC Lament For The Queen (2010) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:70b5b07442c029fda373e068331db3e19d2f625a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2010-08-19T00:00:00.000Z",
+      "fileSize": "288.32 MB"
     },
     {
       "title": "Граф Монте-Кристо (2010) PC",
@@ -15530,14 +15514,6 @@
       "fileSize": "2.67 GB"
     },
     {
-      "title": "Искусство войны: Корея (2010) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:fbef8ff8364a2ae09b7bcdbc84eff58bc2bb4af2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2010-12-05T00:00:00.000Z",
-      "fileSize": "1.72 GB"
-    },
-    {
       "title": "Star Wars: The Force Unleashed 2 (2010) PC | RePack от R.G. NoLimits-Team GameS",
       "uris": [
         "magnet:?xt=urn:btih:2db95d1f4dc0cb585d00b82bbe1e6f9a4cd60724&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -16336,6 +16312,14 @@
       ],
       "uploadDate": "2010-12-24T00:00:00.000Z",
       "fileSize": "1.64 GB"
+    },
+    {
+      "title": "Джекил и Хайд / Jekyll & Hyde (2010) PC | RePack от Spieler",
+      "uris": [
+        "magnet:?xt=urn:btih:5c87c5f504954c2a92a0f10577e0924e045a7e03&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2010-12-24T00:00:00.000Z",
+      "fileSize": "2.65 GB"
     },
     {
       "title": "Сборник старых игр (1989-2004) PC",
@@ -17154,14 +17138,6 @@
       "fileSize": "463.89 MB"
     },
     {
-      "title": "Три Богатыря (2008) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:85ad8a40835b9aa549559952b93fe5e2512f14c5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-01-07T00:00:00.000Z",
-      "fileSize": "1.32 GB"
-    },
-    {
       "title": "Звездный десант / Starship troopers (2006) РС",
       "uris": [
         "magnet:?xt=urn:btih:5f293951075bed4aaf8838f00eb685944d982dd5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -17488,14 +17464,6 @@
       ],
       "uploadDate": "2011-01-13T00:00:00.000Z",
       "fileSize": "990.66 MB"
-    },
-    {
-      "title": "Quake IV + GTX Mod 1.5 (2005) PC | Repack by MOP030B от Zlofenix",
-      "uris": [
-        "magnet:?xt=urn:btih:2433af0300242438781e5511fbe1a53dd1eb8522&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-03-04T00:00:00.000Z",
-      "fileSize": "1.99 GB"
     },
     {
       "title": "Дальнобойщики 3: Покорение Америки + Большие гонки (2010) PC | Repack By Vitek",
@@ -18000,6 +17968,14 @@
       ],
       "uploadDate": "2011-01-25T00:00:00.000Z",
       "fileSize": "169.71 MB"
+    },
+    {
+      "title": "Детектив Бертон. Дело №3. Охотник (2011) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:bddf4679f5561cd2f74c2269c27181721b2879a3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2011-01-25T00:00:00.000Z",
+      "fileSize": "1.22 GB"
     },
     {
       "title": "Антология Black & White (2001-2006) PC | RePack от R.G. ReCoding",
@@ -20354,14 +20330,6 @@
       "fileSize": "4.06 GB"
     },
     {
-      "title": "Шерлок Холмс против Арсена Люпена (2008) PC | NoDVD",
-      "uris": [
-        "magnet:?xt=urn:btih:19b55c9527254215a72495bfcce666fc54ff367a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-03-21T00:00:00.000Z",
-      "fileSize": "259.60 MB"
-    },
-    {
       "title": "Mount and Blade: Dream Collection 2010 - Volume 1 (2010) PC",
       "uris": [
         "magnet:?xt=urn:btih:329fc81a580087abbddbe49b5f408e8fd3c74ca9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -21160,6 +21128,14 @@
       ],
       "uploadDate": "2011-04-05T00:00:00.000Z",
       "fileSize": "3.61 GB"
+    },
+    {
+      "title": "Boulder Dash (2008) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:8e174e97562ebd59461fada3bea98d81ef0a8260&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2011-04-05T00:00:00.000Z",
+      "fileSize": "4.94 MB"
     },
     {
       "title": "Чернобыль: Зона отчуждения / Chernobyl Terrorist Attack (2011) РС | RePack",
@@ -23482,6 +23458,14 @@
       "fileSize": "3.53 GB"
     },
     {
+      "title": "Ведьмак 2: Убийцы Королей / The Witcher 2: Assassins of Kings (2011) PC | DLC",
+      "uris": [
+        "magnet:?xt=urn:btih:f391f8296aa6a455595fce194f55fe5df3f33552&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2011-05-24T00:00:00.000Z",
+      "fileSize": "13.33 MB"
+    },
+    {
       "title": "Stranglehold (2007) PC | RePack от Spieler",
       "uris": [
         "magnet:?xt=urn:btih:5f06753ded484be7fd35932b1bbb017d3f8ad1af&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -24968,14 +24952,6 @@
       ],
       "uploadDate": "2011-06-28T00:00:00.000Z",
       "fileSize": "1.39 GB"
-    },
-    {
-      "title": "Литературные агенты. Проклятие страны Оз / Fiction Fixers: The Curse of OZ (2011) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:e234f23d843489ce3fe13b80137c67d442073763&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-06-28T00:00:00.000Z",
-      "fileSize": "416.90 MB"
     },
     {
       "title": "Cars 2: The Video Game (2011) PC | RePack от Ultra",
@@ -26520,14 +26496,6 @@
       ],
       "uploadDate": "2011-07-19T00:00:00.000Z",
       "fileSize": "55.05 MB"
-    },
-    {
-      "title": "Турок / Turok (2008) PC | Lossless RePack от Spieler",
-      "uris": [
-        "magnet:?xt=urn:btih:0e57960937628b243f5e93818679647b3a51e305&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-07-19T00:00:00.000Z",
-      "fileSize": "8.15 GB"
     },
     {
       "title": "MySims (2008) PC | RePack от R.G. ReCoding",
@@ -28698,6 +28666,14 @@
       "fileSize": "2.50 GB"
     },
     {
+      "title": "Omikron: The Nomad Soul (1999) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:2ab02b701765d5ef51cfbf1aa22e850b83a60508&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2011-08-14T00:00:00.000Z",
+      "fileSize": "1.83 GB"
+    },
+    {
       "title": "Новый хит / The Next Big Thing (2011) PC",
       "uris": [
         "magnet:?xt=urn:btih:8ab8b9f9bcd9178ff22b122ac0081fcd9bd1b759&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -30288,6 +30264,14 @@
       ],
       "uploadDate": "2011-08-30T00:00:00.000Z",
       "fileSize": "1.11 GB"
+    },
+    {
+      "title": "Хроники Риддика / The Chronicles of Riddick Gold (2009) PC | RePack",
+      "uris": [
+        "magnet:?xt=urn:btih:89a4badbc16493ec7423a2b54deccdf37dc28377&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2011-08-30T00:00:00.000Z",
+      "fileSize": "5.24 GB"
     },
     {
       "title": "Axis and Allies (2004) PC",
@@ -33394,12 +33378,12 @@
       "fileSize": "1.04 GB"
     },
     {
-      "title": "Silent Hill - Антология / Silent Hill: Nightmare Edition (1999-2008) PC | RePack от R.G. Механики",
+      "title": "DooM 3 + Resurrection of Evil + аддоны и моды (2011) PC",
       "uris": [
-        "magnet:?xt=urn:btih:dccaa111a8508709b1d2424816ca7a1c91b4f4bb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+        "magnet:?xt=urn:btih:e4451f493c8ad702b7228498c58bda8269a5b9cc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
       "uploadDate": "2011-10-14T00:00:00.000Z",
-      "fileSize": "9.96 GB"
+      "fileSize": "2.89 GB"
     },
     {
       "title": "PES 2012 / Pro Evolution Soccer 2012 (2011) PC | Лицензия",
@@ -34930,14 +34914,6 @@
       "fileSize": "915.08 MB"
     },
     {
-      "title": "Total Immersion Racing (2002) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:29793cabf500a5e73d5803d0afc678f8d17f6be6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-11-08T00:00:00.000Z",
-      "fileSize": "740.57 MB"
-    },
-    {
       "title": "Тайна забытой пещеры (2005) PC | RePack",
       "uris": [
         "magnet:?xt=urn:btih:658e23f2e026ad3d694650f512f1e8fa05313320&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -35696,14 +35672,6 @@
       ],
       "uploadDate": "2011-11-21T00:00:00.000Z",
       "fileSize": "51.67 MB"
-    },
-    {
-      "title": "Гарри Поттер и Тайная комната (2002) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:8134cda0fb92afb330fc2d920167aec0bba079a8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2011-11-21T00:00:00.000Z",
-      "fileSize": "291.06 MB"
     },
     {
       "title": "RACE Injection (2011) PC | RePack от R.G. Origami",
@@ -37160,6 +37128,14 @@
       ],
       "uploadDate": "2011-12-15T00:00:00.000Z",
       "fileSize": "484.40 MB"
+    },
+    {
+      "title": "X³: Albion Prelude (2012) PC | Лицензия",
+      "uris": [
+        "magnet:?xt=urn:btih:3234a468d60f83af44ddb78a70f158f7df804b6f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2011-12-16T00:00:00.000Z",
+      "fileSize": "7.23 GB"
     },
     {
       "title": "Evil Dead - Regeneration (2005) PC | Repack by MOP030B от Zlofenix",
@@ -40224,14 +40200,6 @@
       ],
       "uploadDate": "2012-01-17T00:00:00.000Z",
       "fileSize": "98.31 MB"
-    },
-    {
-      "title": "Russian Racing (2008) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:870131f12bf5e9aa4ebbff93bff63435736c16ca&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2012-01-17T00:00:00.000Z",
-      "fileSize": "254.77 MB"
     },
     {
       "title": "Command & Conquer - Антология (1995-2003) PC | RePack",
@@ -44178,6 +44146,14 @@
       "fileSize": "2.56 GB"
     },
     {
+      "title": "МУТь-ТВ.МегаУбойное Трэш-Телевидение / M.U.D. TV (2010) PC | Repack от Fenixx",
+      "uris": [
+        "magnet:?xt=urn:btih:9e3a8211bc193782f862a02c53fe7bd4d4ee42d8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2012-03-12T00:00:00.000Z",
+      "fileSize": "187.55 MB"
+    },
+    {
       "title": "Tycoon City: New York (2006) PC | Repack",
       "uris": [
         "magnet:?xt=urn:btih:6170f094839ee1f00f439b7a9c2abbe3770fe1da&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -47130,44 +47106,12 @@
       "fileSize": "252.39 MB"
     },
     {
-      "title": "Shaun White Skateboardin​g (2010) PC | RePack от R.G. ReCoding",
-      "uris": [
-        "magnet:?xt=urn:btih:40e588e2818bbf63de9449037fec6bab4c7955f9&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2012-04-18T00:00:00.000Z",
-      "fileSize": "2.24 GB"
-    },
-    {
-      "title": "Bulletstorm (2011) PC | RePack от R.G. UniGamers",
-      "uris": [
-        "magnet:?xt=urn:btih:ab5f7e1a8dfa21293466f81551be52c6feae3b0d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2012-04-18T00:00:00.000Z",
-      "fileSize": "2.86 GB"
-    },
-    {
-      "title": "Football Manager 2012 (2011) PC | Repack от R.G. ReCoding",
-      "uris": [
-        "magnet:?xt=urn:btih:691d7f3e2cb0050f008c36ca19fa2dac12122993&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2012-04-18T00:00:00.000Z",
-      "fileSize": "1.13 GB"
-    },
-    {
       "title": "Watchmen: The End is Nigh - Complete (2009) PC | RePack от Seraph1",
       "uris": [
         "magnet:?xt=urn:btih:801332bdb1a13ec11efb4bbc7ea06f273a81809b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
       "uploadDate": "2012-04-18T00:00:00.000Z",
       "fileSize": "1.90 GB"
-    },
-    {
-      "title": "Naval War: Arctic Circle (2012) PC | RePack от R.G. Element Arts",
-      "uris": [
-        "magnet:?xt=urn:btih:11c877540500d627296c391ee5e2d5f566afbaa7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2012-04-18T00:00:00.000Z",
-      "fileSize": "316.81 MB"
     },
     {
       "title": "Талвисота: Ледяной ад / Тalvisota (2007) PC",
@@ -47704,6 +47648,14 @@
       ],
       "uploadDate": "2012-04-24T00:00:00.000Z",
       "fileSize": "1.25 GB"
+    },
+    {
+      "title": "SoulCalibur 2 (2003) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:52ba737a31234c7353cc05c27b5cb51c9732c426&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2012-04-24T00:00:00.000Z",
+      "fileSize": "900.19 MB"
     },
     {
       "title": "El Matador (2006) PC | Лицензия",
@@ -52368,6 +52320,14 @@
       ],
       "uploadDate": "2012-06-19T00:00:00.000Z",
       "fileSize": "781.44 MB"
+    },
+    {
+      "title": "Штурм: Путь к победе / Squad Assault: Second Wave (2005) PC",
+      "uris": [
+        "magnet:?xt=urn:btih:bbf7c379eeae6bf02917496b3df0e1a00dfd2dab&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2012-06-18T00:00:00.000Z",
+      "fileSize": "673.58 MB"
     },
     {
       "title": "KRAZ (2010) PC | Лицензия",
@@ -59656,6 +59616,14 @@
       ],
       "uploadDate": "2012-11-17T00:00:00.000Z",
       "fileSize": "3.08 GB"
+    },
+    {
+      "title": "Крёстный отец / The Godfather (2006) РС | Лицензия",
+      "uris": [
+        "magnet:?xt=urn:btih:3b2c84ae3b01ffcfe8b656d2b8f66905cdc2ceb2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2012-11-16T00:00:00.000Z",
+      "fileSize": "3.21 GB"
     },
     {
       "title": "Need for Speed: Hot Pursuit 2 (2002) PC | RePack от RA1n",
@@ -72552,6 +72520,14 @@
       ],
       "uploadDate": "2014-02-08T00:00:00.000Z",
       "fileSize": "3.61 GB"
+    },
+    {
+      "title": "Battle Worlds: Kronos (2013) PC | Лицензия",
+      "uris": [
+        "magnet:?xt=urn:btih:1c19661f2c0cd147942e369d989a343be6dc0be0&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2014-02-09T00:00:00.000Z",
+      "fileSize": "922.19 MB"
     },
     {
       "title": "The LEGO Movie - Videogame (2014) PC | Лицензия",
@@ -94154,14 +94130,6 @@
       "fileSize": "607.88 MB"
     },
     {
-      "title": "Танкисты Второй мировой (2005) PC | Лицензия",
-      "uris": [
-        "magnet:?xt=urn:btih:a94497d2c40d15d43a7b251bd633dc2d71986c10&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2016-04-28T00:00:00.000Z",
-      "fileSize": "519.92 MB"
-    },
-    {
       "title": "Ori and the Blind Forest: Definitive Edition (2016) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:62f0bbed3cd8dc42e34b31568d2d4d07d6a664cb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -101754,14 +101722,6 @@
       "fileSize": "371.54 MB"
     },
     {
-      "title": "Batman: Arkham Knight - Premium Edition [v 1.6.2.0 + DLCs] (2015) PC | Steam-Rip от Fisher",
-      "uris": [
-        "magnet:?xt=urn:btih:2210923bbb54018d7c54ba0830edec0c91101c32&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2016-12-11T00:00:00.000Z",
-      "fileSize": "54.18 GB"
-    },
-    {
       "title": "Eisenhorn: XENOS Deluxe Edition [v 1.3] (2016) PC | RePack от qoob",
       "uris": [
         "magnet:?xt=urn:btih:a583b4a41267e9978a9194ef82868765ca16a7ae&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -104210,22 +104170,6 @@
       "fileSize": "8.62 GB"
     },
     {
-      "title": "Shadow Tactics: Blades of the Shogun [v 1.3.4.f] (2016) PC | Steam-Rip от Let'sРlay",
-      "uris": [
-        "magnet:?xt=urn:btih:6934f0eb20f0ade773f30a03c7e8ee3343d28f0e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2017-03-21T00:00:00.000Z",
-      "fileSize": "9.83 GB"
-    },
-    {
-      "title": "Blades of Time: Limited Edition [v.1.6] (2012) PC | Steam-Rip от Let'sРlay",
-      "uris": [
-        "magnet:?xt=urn:btih:30f1c2c342241e3307c163b90d36d11cdfac6926&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2017-03-21T00:00:00.000Z",
-      "fileSize": "3.30 GB"
-    },
-    {
       "title": "The Journey Down: Chapter One (2013) PC | RePack от qoob",
       "uris": [
         "magnet:?xt=urn:btih:a9a46a4cee03cc62db54fc530f8224177d1f34fe&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -105872,14 +105816,6 @@
       ],
       "uploadDate": "2017-05-17T00:00:00.000Z",
       "fileSize": "697.49 MB"
-    },
-    {
-      "title": "Химеры 5: Метка смерти (2017) PC | RePack от SpaceX",
-      "uris": [
-        "magnet:?xt=urn:btih:171a7393c778b7317868460ac1983bdf70189f43&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2017-05-17T00:00:00.000Z",
-      "fileSize": "803.19 MB"
     },
     {
       "title": "Ghostbusters (2016) PC | RePack от qoob",
@@ -121946,14 +121882,6 @@
       "fileSize": "1.60 GB"
     },
     {
-      "title": "Fishing Sim World: Deluxe Edition (2018) PC | Лицензия",
-      "uris": [
-        "magnet:?xt=urn:btih:c962b8702d054e98eaba9fd93f4fb6d3b8686371&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2018-12-28T00:00:00.000Z",
-      "fileSize": "21.63 GB"
-    },
-    {
       "title": "Kenshi [v 1.0.65] (2018) PC | Лицензия",
       "uris": [
         "magnet:?xt=urn:btih:796f356fa585fd39103a263475978564bfb78c9f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -129762,14 +129690,6 @@
       "fileSize": "28.17 GB"
     },
     {
-      "title": "Blacksad: Under the Skin [v 1.0.5] (2019) PC | Repack от xatab",
-      "uris": [
-        "magnet:?xt=urn:btih:4fb43f255c1aaeeeb5d0e57ff1b71cbf75e6e37b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2020-08-05T00:00:00.000Z",
-      "fileSize": "9.58 GB"
-    },
-    {
       "title": "Rage 2 [v 1.09u4] (2019) PC | Steam-Rip от =nemos=",
       "uris": [
         "magnet:?xt=urn:btih:f9f46684d7ffcf93cca00559993349f213d92cd4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -136250,14 +136170,6 @@
       "fileSize": "49.89 GB"
     },
     {
-      "title": "Mafia: Definitive Edition [v 1.0.1 + DLC] (2020) PC | Repack от xatab",
-      "uris": [
-        "magnet:?xt=urn:btih:3ee2af239d55a3c3cd4857d788ec5972827f614b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2020-10-15T00:00:00.000Z",
-      "fileSize": "13.26 GB"
-    },
-    {
       "title": "Age of Empires III: Definitive Edition [v 100.19.18309 + DLCs] (2020) PC | Repack от dixen18",
       "uris": [
         "magnet:?xt=urn:btih:66fda4e8cab3bcd80f21afec00e877d889d7249c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -138002,14 +137914,6 @@
       "fileSize": "10.10 GB"
     },
     {
-      "title": "Крестоносцы 2 / Crusader Kings 2 [v 3.3.0 + 66 DLC] (2012) PC | Лицензия",
-      "uris": [
-        "magnet:?xt=urn:btih:68d9537254a3d2ca28571d4edddbb33fb25a3269&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2020-12-01T00:00:00.000Z",
-      "fileSize": "3.40 GB"
-    },
-    {
       "title": "LEGO Batman 3: Покидая Готэм / LEGO Batman 3: Beyond Gotham [v 1.6 + DLCs] (2014) PC | Лицензия",
       "uris": [
         "magnet:?xt=urn:btih:32ab0bb447300d1a1f9eb0a7cb2cb57b316dec4d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -139426,14 +139330,6 @@
       "fileSize": "3.50 GB"
     },
     {
-      "title": "Men of War II: Arena [13.01.2021] (2020) PC | Online-only",
-      "uris": [
-        "magnet:?xt=urn:btih:ab1a747beade0ab6407a6bdb4d69e3ec325b74c6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2021-01-18T00:00:00.000Z",
-      "fileSize": "6.22 GB"
-    },
-    {
       "title": "Spirit Roots (2019) PC | RePack от SpaceX",
       "uris": [
         "magnet:?xt=urn:btih:50274e70eb6b8f7a28528e44655dc354386305ef&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -140680,14 +140576,6 @@
       ],
       "uploadDate": "2021-02-27T00:00:00.000Z",
       "fileSize": "69.85 GB"
-    },
-    {
-      "title": "Вовочка и Петечка (2002) PC | RePack от Yaroslav98",
-      "uris": [
-        "magnet:?xt=urn:btih:9ed59f75e3fd2545efa33c97c6695df1120d3655&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2021-02-27T00:00:00.000Z",
-      "fileSize": "245.58 MB"
     },
     {
       "title": "Transformers: Battlegrounds [v 1.15877 + 7 DLC] (2020) PC | RePack от FitGirl",
@@ -143306,22 +143194,6 @@
       "fileSize": "400.33 MB"
     },
     {
-      "title": "Mass Effect 2: Legendary Edition [v 2.0.0.48602 + DLCs] (2021) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:78c70567793fa9d690b62c5b4ffd89500c46ded8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2021-06-10T00:00:00.000Z",
-      "fileSize": "20.40 GB"
-    },
-    {
-      "title": "Mass Effect 3: Legendary Edition [v 2.0.0.48602 + DLCs] (2021) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:f731a4d8a3a7e9d2193c2abf0862811a7256a204&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2021-06-10T00:00:00.000Z",
-      "fileSize": "24.73 GB"
-    },
-    {
       "title": "Mass Effect: Legendary Edition [v 2.0.0.48602 + DLCs] (2021) PC | Repack от dixen18",
       "uris": [
         "magnet:?xt=urn:btih:3a40771ad90d82520270e5d5e97b771bb11ccc5d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -145872,14 +145744,6 @@
       ],
       "uploadDate": "2021-10-04T00:00:00.000Z",
       "fileSize": "2.97 GB"
-    },
-    {
-      "title": "NORR Part II: Will Walker (2021) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:6be442c3024867cfd9ce10d21d90d5c662df3d3f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2021-10-05T00:00:00.000Z",
-      "fileSize": "3.41 GB"
     },
     {
       "title": "James Bond 007: Nightfire (2002) PC | RePack от Canek77",
@@ -159778,14 +159642,6 @@
       "fileSize": "297.23 MB"
     },
     {
-      "title": "Rogue Spirit [v 1.006] (2023) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:bc6cb26e95ae15d01d8af2c4011256c715124bd4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2023-03-09T00:00:00.000Z",
-      "fileSize": "1.29 GB"
-    },
-    {
       "title": "Hotel Renovator: Five Star Edition [v 1.0.6.6.285 + DLCs] (2023) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:d8b61d1ea9ad58c26131ba9a0ff5aa5416842a42&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -167672,14 +167528,6 @@
       ],
       "uploadDate": "2025-09-20T00:00:00.000Z",
       "fileSize": "1.24 GB"
-    },
-    {
-      "title": "Cyberpunk 2077: Ultimate Edition [v 2.5 + DLCs] (2020) PC | RePack от Decepticon",
-      "uris": [
-        "magnet:?xt=urn:btih:673ea27718ae52330fd7aa09fd8931a0311ada58&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2026-10-23T00:00:00.000Z",
-      "fileSize": "71.76 GB"
     },
     {
       "title": "The Fabulous Fear Machine (2023) PC | RePack от FitGirl",
@@ -179058,14 +178906,6 @@
       "fileSize": "144.33 GB"
     },
     {
-      "title": "Warhammer 40,000: Space Marine 2 - Ultra Edition [v 12.1.0.1 + DLCs] (2024) PC | RePack от Decepticon",
-      "uris": [
-        "magnet:?xt=urn:btih:f76dfaad5e89e4b49d1596ed6215510994b80323&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2026-03-08T00:00:00.000Z",
-      "fileSize": "140.51 GB"
-    },
-    {
       "title": "Perennial Order [v 1.0.1 HF3] (2024) PC | RePack от Pioneer",
       "uris": [
         "magnet:?xt=urn:btih:17d339819a31e37f7397375c150c23b4655b73d5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -182738,14 +182578,6 @@
       "fileSize": "1.41 GB"
     },
     {
-      "title": "Снусмумрик: Мелодия Муми-дола / Snufkin: Melody of Moominvalley: Digital Deluxe Edition [Build 1678008 + DLCs] (2024) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:6fab344e2ad011abf4477a13d4e646d8982603cd&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2025-01-02T00:00:00.000Z",
-      "fileSize": "3.71 GB"
-    },
-    {
       "title": "Slay the Princess - The Pristine Cut [build 16887603] (2023) PC | RePack от селезень",
       "uris": [
         "magnet:?xt=urn:btih:13badd3a17e1ed57f351fc537c086636e2af8c92&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -182880,6 +182712,14 @@
       ],
       "uploadDate": "2025-01-07T00:00:00.000Z",
       "fileSize": "3.51 GB"
+    },
+    {
+      "title": "Echo Point Nova: Digital Deluxe Edition [v 2.1 + DLC] (2024) PC | RePack от FitGirl",
+      "uris": [
+        "magnet:?xt=urn:btih:3fc367710f39671413746ecb727645f46ee57d16&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2025-08-28T00:00:00.000Z",
+      "fileSize": "2.49 GB"
     },
     {
       "title": "Cartier 06 (2024) PC | RePack от FitGirl",
@@ -184258,12 +184098,12 @@
       "fileSize": "47.31 GB"
     },
     {
-      "title": "Riders Republic [v 1.26.0 Offline] (2021) PC | RePack от FitGirl",
+      "title": "Riders Republic: Premium Edition [v 1.34.0 Offline + DLC's] (2021) PC | RePack от FitGirl",
       "uris": [
-        "magnet:?xt=urn:btih:e72f6e0b405755f086e9e2b6627cd89faf597b52&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+        "magnet:?xt=urn:btih:5771eabfa94004902d20f6f387c3e81e2c1d10be&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
-      "uploadDate": "2025-02-23T00:00:00.000Z",
-      "fileSize": "18.80 GB"
+      "uploadDate": "2026-12-28T00:00:00.000Z",
+      "fileSize": "19.83 GB"
     },
     {
       "title": "Master Of Orion: Conquer the Stars [ v55.1.1 + DLCs] (2016) PC | RePack от Pioneer",
@@ -187058,6 +186898,14 @@
       "fileSize": "3.13 GB"
     },
     {
+      "title": "Mini Racer Car Shop Simulator [v 1.0-2025.19.5.1] (2025) PC | RePack от FitGirl",
+      "uris": [
+        "magnet:?xt=urn:btih:ca1303cf26f0a108b041428920e0914fec251862&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2025-05-12T00:00:00.000Z",
+      "fileSize": "673.05 MB"
+    },
+    {
       "title": "Space Engineers: Ultimate Edition [v 1.206.030 b1 + DLC's] (2019) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:cd3264523e3088246cdc20742816da7b163a761b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -188722,6 +188570,14 @@
       "fileSize": "3.02 GB"
     },
     {
+      "title": "Friday the 13th: The Game [v B12507 + ALL DLCs] (2017) PC | RePack от Canek77",
+      "uris": [
+        "magnet:?xt=urn:btih:e584a3677d59c8efa72d71b085778df2b47d65c8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2025-07-21T00:00:00.000Z",
+      "fileSize": "8.43 GB"
+    },
+    {
       "title": "Kaizen: A Factory Story (2025) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:acf0dc9852f7fc8c1c37fcc49db5dfbbe2ef6c07&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -190338,12 +190194,12 @@
       "fileSize": "18.76 GB"
     },
     {
-      "title": "Hell is Us: Deluxe Edition [v 1.6.47.48410 + DLCs] (2025) PC | RePack от FitGirl",
+      "title": "Hell is Us: Deluxe Edition [v 1.8.125.51687 + DLCs] (2025) PC | RePack от FitGirl",
       "uris": [
-        "magnet:?xt=urn:btih:a5c583dfeaf069dc62ec0eb4b27beaa4f5a8485a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+        "magnet:?xt=urn:btih:47c566526d3098187113ed248486d769d7b91bf0&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
-      "uploadDate": "2026-04-26T00:00:00.000Z",
-      "fileSize": "16.50 GB"
+      "uploadDate": "2026-12-28T00:00:00.000Z",
+      "fileSize": "16.62 GB"
     },
     {
       "title": "Otherskin (2025) PC | RePack от селезень",
@@ -190994,20 +190850,20 @@
       "fileSize": "1.83 GB"
     },
     {
+      "title": "Arctic Awakening (2025) PC | RePack от FitGirl",
+      "uris": [
+        "magnet:?xt=urn:btih:3337225c5936eb0b3ba38de6af0ad8a63f72a7fe&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2025-09-19T00:00:00.000Z",
+      "fileSize": "2.35 GB"
+    },
+    {
       "title": "Terminus: Zombie Survivors - Complete Edition [v 1.2.0.108 + DLC's] (2024) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:0348fa4cbdd7506d014c93460dca3065736fef78&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
       "uploadDate": "2025-09-19T00:00:00.000Z",
       "fileSize": "512.89 MB"
-    },
-    {
-      "title": "Охотники за тайнами 21: Таинственный городок / Mystery Trackers 21: The Shrouded Village CE (2025) PC",
-      "uris": [
-        "magnet:?xt=urn:btih:33787f8109f4d34a0381b7be7f777063669fbd76&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2025-09-20T00:00:00.000Z",
-      "fileSize": "855.62 MB"
     },
     {
       "title": "Puzzle Quest: Immortal Edition [v 1.0.0.3388] (2025) PC | RePack от FitGirl",
@@ -193314,12 +193170,28 @@
       "fileSize": "735.07 MB"
     },
     {
+      "title": "Unmourned [v 1.0] (2025) PC | Repack от FitGirl",
+      "uris": [
+        "magnet:?xt=urn:btih:64aacbdc3e6378bf5661c74a6cbe9ff8935ee392&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2025-11-27T00:00:00.000Z",
+      "fileSize": "12.94 GB"
+    },
+    {
       "title": "Cash Cleaner Simulator: Complete Collection [v 1.5.1.961 + DLC's] (2025) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:c17b4b1129cab89265be7a0ee6f49a46ce5e99dd&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
       "uploadDate": "2026-02-13T00:00:00.000Z",
       "fileSize": "1.52 GB"
+    },
+    {
+      "title": "FIFA 21 [v 1.0.72.32477] (2019) PC | Portable от InsaneRamZes",
+      "uris": [
+        "magnet:?xt=urn:btih:55977487232edaec9beb2997b58082cb4c277ea6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2025-11-27T00:00:00.000Z",
+      "fileSize": "57.31 GB"
     },
     {
       "title": "FIFA 21 [v 1.0.72.32477] (2020) PC | RePack от селезень",
@@ -193336,14 +193208,6 @@
       ],
       "uploadDate": "2026-05-01T00:00:00.000Z",
       "fileSize": "45.02 GB"
-    },
-    {
-      "title": "FIFA 21 [v 1.0.72.32477] (2020) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:439963f10f9c6d0dba78c9b9d02dd626500e82fa&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2025-11-27T00:00:00.000Z",
-      "fileSize": "50.94 GB"
     },
     {
       "title": "Monster Hunter Stories 2: Wings of Ruin - Deluxe Edition [v 1.6.1 + DLCs] (2021) PC | RePack от FitGirl",
@@ -193450,12 +193314,12 @@
       "fileSize": "48.30 GB"
     },
     {
-      "title": "The Outer Worlds 2 - Premium Edition [v.2.1.0.0 + DLCs] [x64] (2025) PC | RePack by HardwareMining от MegaPeer",
+      "title": "The Outer Worlds 2 - Premium Edition [v.2.1.0.1 + DLCs] [x64] (2025) PC | RePack by HardwareMining от MegaPeer",
       "uris": [
-        "magnet:?xt=urn:btih:fd3006032af38df2575ac3328c4d78ab7d21da1b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+        "magnet:?xt=urn:btih:886460e28eaf792dc241664c65299a3c2b2c82d0&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
-      "uploadDate": "2026-12-05T00:00:00.000Z",
-      "fileSize": "80.51 GB"
+      "uploadDate": "2026-12-27T00:00:00.000Z",
+      "fileSize": "80.55 GB"
     },
     {
       "title": "Vampire: The Masquerade - Bloodlines 2 [v.53085 + DLCs] (2025) PC | RePack от HardwareMining",
@@ -195914,12 +195778,12 @@
       "fileSize": "2.99 GB"
     },
     {
-      "title": "Reanimal [v 367303/10 + DLC's] (2026) PC | RePack от FitGirl",
+      "title": "Reanimal [v 3376329/13 + DLC's] (2026) PC | RePack от FitGirl",
       "uris": [
-        "magnet:?xt=urn:btih:be286aef5d3ac2d765c8eb27e61b5cd11489b584&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+        "magnet:?xt=urn:btih:fe585b4e878050009c5d5de97b2a965cf6f1504c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
       ],
-      "uploadDate": "2026-08-10T00:00:00.000Z",
-      "fileSize": "9.54 GB"
+      "uploadDate": "2026-12-28T00:00:00.000Z",
+      "fileSize": "10.48 GB"
     },
     {
       "title": "S.T.A.L.K.E.R.: Трилогия / S.T.A.L.K.E.R.: Trilogy (2007-2009) PC | Лицензия",
@@ -196776,14 +196640,6 @@
       ],
       "uploadDate": "2026-03-08T00:00:00.000Z",
       "fileSize": "884.99 MB"
-    },
-    {
-      "title": "Desynced [v 1.0.17522] (2026) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:a1091878a1e53b33971d44aa110cda03622ef93b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2026-03-08T00:00:00.000Z",
-      "fileSize": "1.45 GB"
     },
     {
       "title": "Disciples: Domination - Deluxe Edition [v 1.5.0.3413+ DLC] (2026) PC | RePack от Decepticon",
@@ -198280,6 +198136,14 @@
       ],
       "uploadDate": "2026-12-13T00:00:00.000Z",
       "fileSize": "46.86 GB"
+    },
+    {
+      "title": "Heroes of Might and Magic: Olden Era [v 0.80.07 / Early Access] (2026) PC | RePack от селезень",
+      "uris": [
+        "magnet:?xt=urn:btih:1354a0167946ce53c8b1f4d962823a47cf69363c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2026-04-30T00:00:00.000Z",
+      "fileSize": "1.94 GB"
     },
     {
       "title": "Bus Bound [build 22926160] (2026) PC | RePack от селезень",
@@ -200936,22 +200800,6 @@
       ],
       "uploadDate": "2026-07-28T00:00:00.000Z",
       "fileSize": "1.48 GB"
-    },
-    {
-      "title": "Rail Route: Supporter Bundle [v 3.0.13 + DLC's] (2024) PC | RePack от FitGirl",
-      "uris": [
-        "magnet:?xt=urn:btih:a2f570a9c9c0840bd68da6dff5e3c24e830aa300&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2026-07-28T00:00:00.000Z",
-      "fileSize": "306.57 MB"
-    },
-    {
-      "title": "Witch It [v1.8.0 | Multiplayer Only] (2020) PC | Portable от Pioneer",
-      "uris": [
-        "magnet:?xt=urn:btih:a8061ab3a2e63d5aa73a9accd2bce4ae69e2a0dc&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2026-07-28T00:00:00.000Z",
-      "fileSize": "8.18 GB"
     },
     {
       "title": "Forsaken Realms: Vahrin's Call [v 1.0.15] (2026) PC | RePack от FitGirl",
@@ -204506,14 +204354,6 @@
       "fileSize": "3.64 GB"
     },
     {
-      "title": "Cuphead [v 1.3.9 + DLC + CupheadCoop Mod] (2017) PC | RePack by Mizantrop1337",
-      "uris": [
-        "magnet:?xt=urn:btih:ff741ec36216d997ab9d721b5f4b54400d8dca41&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
-      ],
-      "uploadDate": "2026-11-15T00:00:00.000Z",
-      "fileSize": "3.67 GB"
-    },
-    {
       "title": "Fish & Hike (2026) PC | RePack от FitGirl",
       "uris": [
         "magnet:?xt=urn:btih:ff7c383574517e976622655535bb542f2ef50783&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
@@ -204744,6 +204584,14 @@
       ],
       "uploadDate": "2026-11-23T00:00:00.000Z",
       "fileSize": "2.71 GB"
+    },
+    {
+      "title": "Crimson Desert Enhanced - Deluxe Edition [v 2.07.01 + DLCs] (2026) PC | Repack от Decepticon",
+      "uris": [
+        "magnet:?xt=urn:btih:5cfd73395f5500035a6ab323e116d3a8608b006d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2026-12-27T00:00:00.000Z",
+      "fileSize": "93.69 GB"
     },
     {
       "title": "Phantom Blade Zero - Digital Deluxe Edition [v 302256-17280 + DLC's] (2026) PC | RePack от FitGirl",
@@ -205920,6 +205768,22 @@
       ],
       "uploadDate": "2026-12-27T00:00:00.000Z",
       "fileSize": "3.89 GB"
+    },
+    {
+      "title": "Cuphead [v 1.3.9 + DLC + Online Co-op Mod] (2017) PC | RePack by Mizantrop1337",
+      "uris": [
+        "magnet:?xt=urn:btih:569c38d45b350ad93023e9c420014a8ff4fb416e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2026-12-27T00:00:00.000Z",
+      "fileSize": "3.67 GB"
+    },
+    {
+      "title": "Crimson Desert Enhanced - Deluxe Edition [v.2.07.01+DLC's] (2026) PC | RePack by HardwareMining от MegaPeer",
+      "uris": [
+        "magnet:?xt=urn:btih:f6b3b0385f928f4e98d9b381a4fae7900ab57f6e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce"
+      ],
+      "uploadDate": "2026-12-28T00:00:00.000Z",
+      "fileSize": "121.16 GB"
     }
   ]
 }
